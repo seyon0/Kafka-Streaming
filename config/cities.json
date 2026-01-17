@@ -1,0 +1,14 @@
+{
+    "cities": [
+        {"name": "New York", "country": "US"},
+        {"name": "London", "country": "UK"},
+        {"name": "Tokyo", "country": "Japan"},
+        {"name": "Sydney", "country": "Australia"},
+        {"name": "Mumbai", "country": "India"},
+        {"name": "Berlin", "country": "Germany"},
+        {"name": "São Paulo", "country": "Brazil"},
+        {"name": "Cairo", "country": "Egypt"},
+        {"name": "Paris", "country": "France"},
+        {"name": "Toronto", "country": "Canada"}
+    ]
+}
